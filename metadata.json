@@ -1,0 +1,7 @@
+{
+  "name": "Quick Tree",
+  "description": "A modern food delivery platform with real-time ETA prediction and smart restaurant suggestions.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
